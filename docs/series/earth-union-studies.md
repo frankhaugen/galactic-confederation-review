@@ -6,7 +6,7 @@ This series is for readers trying to understand Earth Union on its own terms—n
 
 ## What this series does not cover
 
-Earth Union Studies does not provide a complete constitutional history of the Compact, full Fleet order of battle, or exhaustive xenological survey. Founding-era Confederation history appears in Historical Summaries and Guardianship Debates. Communications constraints and ansible practice appear under Communications and Transit.
+Earth Union Studies does not provide a complete constitutional history of the Compact, full Fleet order of battle, or exhaustive xenological survey. Founding-era Confederation history appears in Historical Summaries and Guardianship Debates. Communications constraints and ansible rumours appear under Communications and Transit.
 
 ## Start here
 

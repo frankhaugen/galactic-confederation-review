@@ -80,7 +80,7 @@ META = {
     "ansible-is-not-a-radio.md": {
         "series": "Infrastructure & Commerce",
         "tags": ["Infrastructure & Commerce", "Earth Fleet", "Engineering"],
-        "description": "Public-science correction of common misunderstandings about ansible communication.",
+        "description": "A physicist examines the rumours surrounding Earth Fleet distress lockets.",
     },
     "prize-class-recovery-and-the-vigilantism-line.md": {
         "series": "Law, Cognition & Enforcement",

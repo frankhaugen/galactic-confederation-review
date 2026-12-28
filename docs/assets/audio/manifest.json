@@ -5,15 +5,6 @@
       "status": "skipped",
       "output": "docs/assets/audio/galactic-confederation-at-founding.mp3"
     },
-    "ansible-is-not-a-radio": {
-      "slug": "ansible-is-not-a-radio",
-      "status": "generated",
-      "backend": "edge-tts",
-      "chunks": 6,
-      "chars": 17960,
-      "output": "docs/assets/audio/ansible-is-not-a-radio.mp3",
-      "generated_at": "2026-07-08T14:27:22.643447+00:00"
-    },
     "bells-bread-and-field-hospitals": {
       "slug": "bells-bread-and-field-hospitals",
       "status": "generated",
@@ -130,15 +121,6 @@
       "chars": 16972,
       "output": "docs/assets/audio/the-compromise-that-named-the-chain.mp3",
       "generated_at": "2026-07-08T15:33:01.461738+00:00"
-    },
-    "the-confederation-does-not-deliver-messages": {
-      "slug": "the-confederation-does-not-deliver-messages",
-      "status": "generated",
-      "backend": "edge-tts",
-      "chunks": 3,
-      "chars": 8056,
-      "output": "docs/assets/audio/the-confederation-does-not-deliver-messages.mp3",
-      "generated_at": "2026-07-08T15:35:28.814489+00:00"
     },
     "the-door-was-not-hidden": {
       "slug": "the-door-was-not-hidden",
@@ -310,15 +292,6 @@
       "chars": 11007,
       "output": "assets/audio/the-registry-name-is-not-the-place.mp3",
       "generated_at": "2026-07-09T11:02:10.952657+00:00"
-    },
-    "the-price-of-someone-elses-patrol": {
-      "slug": "the-price-of-someone-elses-patrol",
-      "status": "generated",
-      "backend": "edge-tts",
-      "chunks": 6,
-      "chars": 19651,
-      "output": "assets/audio/the-price-of-someone-elses-patrol.mp3",
-      "generated_at": "2026-07-09T13:31:16.292087+00:00"
     },
     "why-the-galactic-confederation-has-no-reforms": {
       "slug": "why-the-galactic-confederation-has-no-reforms",

@@ -199,7 +199,7 @@ Vaelor should not interrupt a rival while it is paying to be resented.
 
 None of this requires romanticizing Earth Fleet.
 
-Earth Fleet is dangerous. Its command continuity is unusually strong, especially where ansible-linked command structures are involved. Its squadrons are highly mobile, procedurally disciplined, and experienced in ambiguous legal environments. Its crews are accustomed to acting before consensus forms.
+Earth Fleet is dangerous. Its command continuity is unusually strong. Its squadrons are highly mobile, procedurally disciplined, and experienced in ambiguous legal environments. Its crews are accustomed to acting before consensus forms.
 
 That last trait deserves attention.
 

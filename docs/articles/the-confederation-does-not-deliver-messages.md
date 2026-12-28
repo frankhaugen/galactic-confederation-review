@@ -129,7 +129,7 @@ The mesh is critical for defense but does not replace national command networks.
 
 Instead, the mesh distributes situational awareness: signatures, engagement warnings, threat classifications, safe-navigation advisories. Philosophy: spread information everywhere; let local actors decide how to act.
 
-This complements scarce strategic channels such as Earth Fleet ansible capacity. Ansible moves consequence. The mesh moves awareness. Confusing the two produces bad procurement and worse doctrine.
+The Mesh must not be confused with the hypothetical faster-than-light signalling technology sometimes invoked to explain Earth Fleet distress lockets. Reports of those devices do not establish a communications service available to the Confederation.
 
 ### Failure Tolerance
 

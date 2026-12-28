@@ -1,8 +1,8 @@
 # Communications and Transit
 
-The Communications and Transit series republishes works on ansibles, message systems, transit constraints, faster-than-light operations, and the institutional consequences of distance across the Confederation.
+The Communications and Transit series republishes works on the ansible rumours, message systems, transit constraints, faster-than-light operations, and the institutional consequences of distance across the Confederation.
 
-This series is for readers who need to understand why message policy and physical transit are never separable—not for readers treating ansible as metaphor or radio with a longer range.
+This series is for readers who need to understand why message policy and physical transit are never separable—including the distinction between observed communications and speculation.
 
 ## What this series does not cover
 
